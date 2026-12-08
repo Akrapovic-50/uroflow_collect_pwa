@@ -1,0 +1,17 @@
+{
+  "name": "UroFlow Collect",
+  "short_name": "UroFlow",
+  "description": "Collecte audio/vidéo synchronisée pour étude uroflowmétrique",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020617",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2966/2966327.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
