@@ -954,7 +954,7 @@ export default function App() {
     waterLevel: 'Normal',
     doorStatus: 'Fermée',
     fanNoise: 'Désactivé',
-    referenceDevice: 'Laborie Urocap',
+    referenceDevice: '',
   });
 
   // Media / Hardware Error State
